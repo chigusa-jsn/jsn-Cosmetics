@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "WXW",
+  "WWW",
+  "W W"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:orange_wool"
+  },
+  "X": {
+   "item": "minecraft:sweet_berries"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kigurumi_fox",
+  "count": 1
+ }
+}

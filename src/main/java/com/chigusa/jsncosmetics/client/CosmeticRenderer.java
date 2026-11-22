@@ -40,33 +40,58 @@ public class CosmeticRenderer implements ICurioRenderer {
                                                                           float limbSwing, float limbSwingAmount, float partialTicks,
                                                                           float ageInTicks, float netHeadYaw, float headPitch) {
         if (!(parent.getModel() instanceof HumanoidModel<?> hm)) return;
-        if (spec.kind().equals("outfit")) {
-            if (outfit == null) outfit = new HumanoidModel<>(Minecraft.getInstance().getEntityModels().bakeLayer(CosmeticsClient.OUTFIT));
-            ((HumanoidModel) hm).copyPropertiesTo(outfit);
-            outfit.setAllVisible(true);
-            ResourceLocation tex = ResourceLocation.fromNamespaceAndPath(JsnCosmetics.MODID, "textures/outfit/" + spec.id() + ".png");
-            outfit.renderToBuffer(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(tex)), light, OverlayTexture.NO_OVERLAY);
-            return;
+        switch (spec.kind()) {
+            case "outfit" -> outfit(hm, pose, buffers, light, spec.id());
+            case "kigurumi" -> {
+                outfit(hm, pose, buffers, light, spec.id());
+                head(hm, pose, buffers, light, spec.id() + "_hood");
+                if (spec.tail()) tail(hm, pose, buffers, light, spec.id() + "_tail", limbSwing, limbSwingAmount, ageInTicks);
+            }
+            default -> {
+                if (spec.slot().equals("cos_tail")) tail(hm, pose, buffers, light, spec.id(), limbSwing, limbSwingAmount, ageInTicks);
+                else head(hm, pose, buffers, light, spec.id());
+            }
         }
-        BakedModel model = Minecraft.getInstance().getModelManager().getModel(CosmeticsClient.model(spec.id()));
+    }
+
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    private void outfit(HumanoidModel<?> hm, PoseStack pose, MultiBufferSource buffers, int light, String id) {
+        if (outfit == null) outfit = new HumanoidModel<>(Minecraft.getInstance().getEntityModels().bakeLayer(CosmeticsClient.OUTFIT));
+        ((HumanoidModel) hm).copyPropertiesTo(outfit);
+        outfit.setAllVisible(true);
+        ResourceLocation tex = ResourceLocation.fromNamespaceAndPath(JsnCosmetics.MODID, "textures/outfit/" + id + ".png");
+        outfit.renderToBuffer(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(tex)), light, OverlayTexture.NO_OVERLAY);
+    }
+
+    /** 頭について動く（耳・帽子・お面・フード） */
+    private void head(HumanoidModel<?> hm, PoseStack pose, MultiBufferSource buffers, int light, String model) {
         pose.pushPose();
-        if (spec.slot().equals("cos_tail")) {
-            hm.body.translateAndRotate(pose);
-            pose.mulPose(Axis.ZP.rotationDegrees(180));
-            pose.translate(-0.5, -0.75, -0.5);
-            // 腰のつけ根（8, 1, 10）を中心にゆらす。歩くと大きくゆれる
-            float sway = (float) Math.sin(ageInTicks * 0.09f) * 9f + (float) Math.sin(limbSwing * 0.6f) * limbSwingAmount * 18f;
-            pose.translate(0.5, 1 / 16f, 10 / 16f);
-            pose.mulPose(Axis.YP.rotationDegrees(sway));
-            pose.mulPose(Axis.XP.rotationDegrees(-limbSwingAmount * 15f));
-            pose.translate(-0.5, -1 / 16f, -10 / 16f);
-        } else {
-            hm.head.translateAndRotate(pose);
-            pose.mulPose(Axis.ZP.rotationDegrees(180));
-            pose.translate(-0.5, 0, -0.5);
-        }
-        Minecraft.getInstance().getBlockRenderer().getModelRenderer().renderModel(pose.last(), buffers.getBuffer(Sheets.cutoutBlockSheet()),
-                null, model, 1f, 1f, 1f, light, OverlayTexture.NO_OVERLAY, ModelData.EMPTY, null);
+        hm.head.translateAndRotate(pose);
+        pose.mulPose(Axis.ZP.rotationDegrees(180));
+        pose.translate(-0.5, 0, -0.5);
+        draw(pose, buffers, light, model);
         pose.popPose();
+    }
+
+    /** 腰について、ゆらゆらゆれる（しっぽ） */
+    private void tail(HumanoidModel<?> hm, PoseStack pose, MultiBufferSource buffers, int light, String model,
+                      float limbSwing, float limbSwingAmount, float ageInTicks) {
+        pose.pushPose();
+        hm.body.translateAndRotate(pose);
+        pose.mulPose(Axis.ZP.rotationDegrees(180));
+        pose.translate(-0.5, -0.75, -0.5);
+        float sway = (float) Math.sin(ageInTicks * 0.09f) * 9f + (float) Math.sin(limbSwing * 0.6f) * limbSwingAmount * 18f;
+        pose.translate(0.5, 1 / 16f, 10 / 16f);
+        pose.mulPose(Axis.YP.rotationDegrees(sway));
+        pose.mulPose(Axis.XP.rotationDegrees(-limbSwingAmount * 15f));
+        pose.translate(-0.5, -1 / 16f, -10 / 16f);
+        draw(pose, buffers, light, model);
+        pose.popPose();
+    }
+
+    private static void draw(PoseStack pose, MultiBufferSource buffers, int light, String model) {
+        BakedModel m = Minecraft.getInstance().getModelManager().getModel(CosmeticsClient.model(model));
+        Minecraft.getInstance().getBlockRenderer().getModelRenderer().renderModel(pose.last(), buffers.getBuffer(Sheets.cutoutBlockSheet()),
+                null, m, 1f, 1f, 1f, light, OverlayTexture.NO_OVERLAY, ModelData.EMPTY, null);
     }
 }

@@ -10,10 +10,10 @@ for it in items:
     buf = io.BytesIO(); Image.open(f"{IMG}/{it['id']}.png").save(buf, "WEBP", lossless=True)
     img[it["id"]] = "data:image/webp;base64," + base64.b64encode(buf.getvalue()).decode()
 WA = ("yukata", "furisode", "jinbei", "happi", "miko", "ninja")
-data = {"img": img, "ears": [], "tail": [], "hat": [], "face": [], "wa": [], "west": []}
+data = {"img": img, "kigu": [], "ears": [], "tail": [], "hat": [], "face": [], "wa": [], "west": []}
 for it in items:
     i = it["id"]
-    g = ("ears" if "mimi" in i else "hat") if it["slot"] == "cos_head" else {"cos_tail": "tail", "cos_face": "face"}.get(it["slot"]) or ("wa" if i.startswith(WA) else "west")
+    g = "kigu" if it["kind"] == "kigurumi" else ("ears" if "mimi" in i else "hat") if it["slot"] == "cos_head" else {"cos_tail": "tail", "cos_face": "face"}.get(it["slot"]) or ("wa" if i.startswith(WA) else "west")
     tags = []
     if "chest" in it["hides"] and "legs" not in it["hides"]:
         tags.append("上だけ")

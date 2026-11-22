@@ -440,6 +440,246 @@
     "legs",
     "feet"
    ]
+  },
+  {
+   "id": "kigurumi_cat_white",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_cat_black",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_cat_calico",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_fox",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_rabbit",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_bear",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_panda",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_shiba",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_tanuki",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_wolf",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_polar_bear",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_sheep",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_pig",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_cow",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_frog",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": false
+  },
+  {
+   "id": "kigurumi_axolotl",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_penguin",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": false
+  },
+  {
+   "id": "kigurumi_chick",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_enaga",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": true
+  },
+  {
+   "id": "kigurumi_capybara",
+   "slot": "cos_outfit",
+   "kind": "kigurumi",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tail": false
   }
  ]
 }

@@ -1,0 +1,217 @@
+{
+ "textures": {
+  "f": "jsn_cosmetics:item/kfur_shiba",
+  "q": "jsn_cosmetics:item/hoodface_shiba",
+  "i": "jsn_cosmetics:item/kinner_shiba",
+  "d": "jsn_cosmetics:item/kdark",
+  "t": "jsn_cosmetics:item/tip_white",
+  "particle": "jsn_cosmetics:item/kfur_shiba"
+ },
+ "elements": [
+  {
+   "from": [
+    7.3,
+    1,
+    10
+   ],
+   "to": [
+    8.7,
+    2.4,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      13.6,
+      8.7,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      13.6,
+      8.7,
+      15
+     ]
+    },
+    "east": {
+     "texture": "#f",
+     "uv": [
+      4,
+      13.6,
+      6,
+      15
+     ]
+    },
+    "west": {
+     "texture": "#f",
+     "uv": [
+      10,
+      13.6,
+      12,
+      15
+     ]
+    },
+    "up": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      10,
+      8.7,
+      12
+     ]
+    },
+    "down": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      4,
+      8.7,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.3,
+    2.4,
+    11.2
+   ],
+   "to": [
+    8.7,
+    4.4,
+    12.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      11.6,
+      8.7,
+      13.6
+     ]
+    },
+    "south": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      11.6,
+      8.7,
+      13.6
+     ]
+    },
+    "east": {
+     "texture": "#f",
+     "uv": [
+      3.4,
+      11.6,
+      4.8,
+      13.6
+     ]
+    },
+    "west": {
+     "texture": "#f",
+     "uv": [
+      11.2,
+      11.6,
+      12.6,
+      13.6
+     ]
+    },
+    "up": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      11.2,
+      8.7,
+      12.6
+     ]
+    },
+    "down": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      3.4,
+      8.7,
+      4.8
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7.3,
+    4,
+    10.4
+   ],
+   "to": [
+    8.7,
+    5.2,
+    11.8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      10.8,
+      8.7,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      10.8,
+      8.7,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#f",
+     "uv": [
+      4.2,
+      10.8,
+      5.6,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#f",
+     "uv": [
+      10.4,
+      10.8,
+      11.8,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      10.4,
+      8.7,
+      11.8
+     ]
+    },
+    "down": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      4.2,
+      8.7,
+      5.6
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

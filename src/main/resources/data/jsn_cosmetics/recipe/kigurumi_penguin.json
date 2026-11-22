@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "WXW",
+  "WWW",
+  "W W"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "X": {
+   "item": "minecraft:cod"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kigurumi_penguin",
+  "count": 1
+ }
+}

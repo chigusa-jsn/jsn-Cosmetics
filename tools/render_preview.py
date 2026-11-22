@@ -39,9 +39,11 @@ import numpy as np
 for it in items:
     back = (lambda p: np.array([16 - p[0], p[1], 16 - p[2]])) if it["slot"] == "cos_tail" else None
     faces = ns["faces_of"](mannequin("jsn_cosmetics:x/mannequin"), xf=back)
-    if it["kind"] == "outfit":
+    if it["kind"] in ("outfit", "kigurumi"):
         ns["_tex"][f"o:{it['id']}"] = Image.open(f"{A}/textures/outfit/{it['id']}.png").convert("RGBA")
         faces += ns["faces_of"](mannequin(f"o:{it['id']}", 0.3))
+        if it["kind"] == "kigurumi":
+            faces += ns["faces_of"](json.load(open(f"{A}/models/cosmetic/{it['id']}_hood.json", encoding="utf-8")), offset=(0, 24, 0))
     else:
         m = json.load(open(f"{A}/models/cosmetic/{it['id']}.json", encoding="utf-8"))
         off = (0, 24, 0) if it["slot"] != "cos_tail" else (0, 12, 0)

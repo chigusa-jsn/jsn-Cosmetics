@@ -31,8 +31,8 @@ public class JsnCosmetics {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
-    /** 衣装1つの決まりごと：slot（cos_head など）、kind（model=立体 / outfit=服）、hides（かくす鎧） */
-    public record Spec(String id, String slot, String kind, List<String> hides) {}
+    /** 衣装1つの決まりごと：slot（cos_head など）、kind（model=立体 / outfit=服 / kigurumi=服＋フード＋しっぽ）、hides（かくす鎧） */
+    public record Spec(String id, String slot, String kind, List<String> hides, boolean tail) {}
 
     public static final List<Spec> SPECS = new ArrayList<>();
     public static final Map<String, DeferredItem<CosmeticItem>> BY_ID = new LinkedHashMap<>();
@@ -44,7 +44,8 @@ public class JsnCosmetics {
                 JsonObject o = e.getAsJsonObject();
                 List<String> hides = new ArrayList<>();
                 for (JsonElement h : o.getAsJsonArray("hides")) hides.add(h.getAsString());
-                SPECS.add(new Spec(o.get("id").getAsString(), o.get("slot").getAsString(), o.get("kind").getAsString(), hides));
+                SPECS.add(new Spec(o.get("id").getAsString(), o.get("slot").getAsString(), o.get("kind").getAsString(), hides,
+                        o.has("tail") && o.get("tail").getAsBoolean()));
             }
         } catch (Exception ex) {
             throw new IllegalStateException("jsn_cosmetics_specs.json を読めません", ex);

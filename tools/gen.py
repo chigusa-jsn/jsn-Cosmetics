@@ -574,6 +574,164 @@ def santa(o):
 
 outfit("santa", "サンタ服", "Santa Suit", WHOLE, ("#c81e28", "#fafafa"), (["RWR", "RRR", "R R"], {"R": "minecraft:red_wool", "W": "minecraft:white_wool"}), santa)
 
+# ============================================================ 着ぐるみ（服＋耳つきフード＋しっぽ）
+KIGU = {
+    # id: (日本語, 英語, 毛, お腹, 耳, しっぽ, 羊毛, 特別な材料)
+    "cat_white": ("白猫", "White Cat", (238, 238, 236), (250, 235, 235), "cat", "cat", "white", "minecraft:string"),
+    "cat_black": ("黒猫", "Black Cat", (40, 40, 46), (70, 70, 78), "cat", "cat", "black", "minecraft:string"),
+    "cat_calico": ("三毛猫", "Calico Cat", (240, 236, 228), (252, 250, 245), "cat", "cat", "orange", "minecraft:string"),
+    "fox": ("狐", "Fox", (222, 120, 45), (250, 245, 240), "fox", "fox", "orange", "minecraft:sweet_berries"),
+    "rabbit": ("うさぎ", "Rabbit", (245, 242, 240), (250, 225, 230), "rabbit", "rabbit", "white", "minecraft:carrot"),
+    "bear": ("くま", "Bear", (130, 85, 50), (200, 160, 120), "bear", "bear", "brown", "minecraft:honeycomb"),
+    "panda": ("パンダ", "Panda", (245, 245, 245), (250, 250, 250), "bear_black", "bear", "white", "minecraft:bamboo"),
+    "shiba": ("柴犬", "Shiba Dog", (214, 150, 80), (250, 245, 235), "cat", "dog", "orange", "minecraft:bone"),
+    "tanuki": ("たぬき", "Tanuki", (120, 95, 70), (200, 180, 150), "bear", "fox", "brown", "minecraft:oak_leaves"),
+    "wolf": ("オオカミ", "Wolf", (200, 200, 205), (240, 240, 240), "fox", "wolf", "light_gray", "minecraft:bone_block"),
+    "polar_bear": ("シロクマ", "Polar Bear", (242, 242, 238), (250, 250, 248), "bear", "bear", "white", "minecraft:salmon"),
+    "sheep": ("ヒツジ", "Sheep", (245, 245, 245), (225, 205, 180), "dog", "rabbit", "white", "minecraft:mutton"),
+    "pig": ("ブタ", "Pig", (240, 165, 165), (250, 195, 195), "dog", "rabbit", "pink", "minecraft:porkchop"),
+    "cow": ("ウシ", "Cow", (245, 245, 245), (240, 180, 175), "dog", "cat", "black", "minecraft:leather"),
+    "frog": ("カエル", "Frog", (120, 165, 75), (225, 220, 170), "frog", None, "lime", "minecraft:slime_ball"),
+    "axolotl": ("ウーパールーパー", "Axolotl", (240, 160, 190), (250, 200, 215), "gills", "fox", "pink", "minecraft:tropical_fish"),
+    "penguin": ("ペンギン", "Penguin", (40, 45, 60), (245, 245, 245), None, None, "black", "minecraft:cod"),
+    "chick": ("ひよこ", "Chick", (250, 215, 70), (255, 235, 140), None, "rabbit", "yellow", "minecraft:egg"),
+    "enaga": ("シマエナガ", "Long-tailed Tit", (250, 250, 250), (255, 255, 255), None, "enaga", "white", "minecraft:snowball"),
+    "capybara": ("カピバラ", "Capybara", (160, 112, 72), (185, 135, 95), "bear", None, "brown", "minecraft:sugar_cane"),
+}
+
+
+def shift(els, dy):
+    out = []
+    for e in els:
+        e = json.loads(json.dumps(e))
+        e["from"][1] += dy; e["to"][1] += dy
+        if "rotation" in e:
+            e["rotation"]["origin"][1] += dy
+        out.append(e)
+    return out
+
+
+def hood_ears(kind):
+    if kind is None:
+        return []
+    if kind == "bear_black":
+        return [dict(e, faces={k: dict(v, texture="#d") for k, v in e["faces"].items()}) for e in shift(ears_model("bear"), 0.9)]
+    if kind == "frog":
+        return [b(4.5, 8.8, 3.6, 7, 10.8, 6, "f"), b(9, 8.8, 3.6, 11.5, 10.8, 6, "f"),
+                b(5, 9.3, 3.5, 6.5, 10.5, 3.6, "d"), b(9.5, 9.3, 3.5, 11, 10.5, 3.6, "d")]
+    if kind == "gills":
+        out = []
+        for i, yy in enumerate((7, 5.5, 4)):
+            out.append(b(1.6 + i * 0.3, yy, 7, 3.3, yy + 1, 8, "i"))
+            out.append(b(12.7, yy, 7, 14.4 - i * 0.3, yy + 1, 8, "i"))
+        return out
+    return shift(ears_model(kind), 0.9)
+
+
+def hood(kind):
+    """頭をおおうフード（顔の前は開いている）"""
+    f = "f"
+    return [b(3.4, 8, 3.4, 12.6, 8.9, 12.6, f), b(3.4, -0.2, 11.7, 12.6, 8, 12.6, f),
+            b(3.3, -0.2, 3.4, 4.1, 8, 11.7, f), b(11.9, -0.2, 3.4, 12.7, 8, 11.7, f),
+            b(3.4, 6.6, 3.2, 12.6, 8.9, 4.0, {"north": "q", "south": f, "east": f, "west": f, "up": f, "down": f}, uv={"north": [0, 4, 16, 12]}),
+            b(3.4, -0.2, 3.3, 4.6, 6.6, 4.0, f), b(11.4, -0.2, 3.3, 12.6, 6.6, 4.0, f)] + hood_ears(kind)
+
+
+def enaga_tail():
+    return [b(7.4, 0.5, 10, 8.6, 1.3, 16, "d"), b(7.6, 0.5, 16, 8.4, 1.1, 19, "d")]
+
+
+def kigu_body(o, a, fur, belly):
+    for p in ("body", "rarm", "larm", "rleg", "lleg"):
+        o.fill(p, fur)
+    # お腹
+    o.front("body", lambda d, x, y: d.rectangle([x + 2, y + 3, x + 5, y + 11], fill=belly))
+    # 手足の先
+    paw = shade(fur, 0.8) if a not in ("panda",) else (35, 35, 40, 255)
+    for p in ("rarm", "larm"):
+        o.fill(p, paw, rows=(10, 12))
+    for p in ("rleg", "lleg"):
+        o.fill(p, paw, rows=(10, 12))
+    if a == "panda":
+        for p in ("rarm", "larm", "rleg", "lleg"):
+            o.fill(p, (35, 35, 40, 255))
+        o.band("body", 0, (35, 35, 40, 255), 3)
+    if a == "cow":
+        rnd = random.Random(5)
+        for p in ("body", "rarm", "larm", "rleg", "lleg"):
+            def spots(d, x, y, w, h):
+                for _ in range(2):
+                    sx, sy = x + rnd.randint(0, w - 2), y + rnd.randint(0, h - 3)
+                    d.rectangle([sx, sy, sx + 1, sy + 2], fill=(35, 30, 30, 255))
+            o.pattern(p, spots)
+    if a == "cat_calico":
+        o.back("body", lambda d, x, y: (d.rectangle([x, y + 1, x + 3, y + 5], fill=(225, 130, 50, 255)), d.rectangle([x + 4, y + 6, x + 7, y + 10], fill=(40, 35, 35, 255))))
+    if a == "tanuki":
+        o.back("body", lambda d, x, y: d.rectangle([x + 1, y + 2, x + 6, y + 9], fill=(90, 70, 50, 255)))
+    if a == "enaga":
+        o.back("body", lambda d, x, y: (d.rectangle([x, y, x + 1, y + 11], fill=(40, 35, 35, 255)), d.rectangle([x + 6, y, x + 7, y + 11], fill=(40, 35, 35, 255)),
+                                         d.rectangle([x + 2, y + 2, x + 5, y + 6], fill=(150, 110, 110, 255))))
+    if a == "penguin":
+        for p in ("rleg", "lleg"):
+            o.fill(p, (240, 150, 40, 255), rows=(10, 12))
+    if a == "chick":
+        for p in ("rleg", "lleg"):
+            o.fill(p, (240, 140, 40, 255), rows=(9, 12))
+
+
+def hood_face(a, fur):
+    im = Image.new("RGBA", (16, 16)); noise_fill(im, fur, 4, 31); d = ImageDraw.Draw(im)
+    dark = (30, 25, 25, 255)
+    if a == "panda":
+        d.ellipse([2, 5, 6, 10], fill=dark); d.ellipse([9, 5, 13, 10], fill=dark)
+    d.rectangle([3, 7, 4, 8], fill=dark if a not in ("panda",) else (250, 250, 250, 255)); d.rectangle([11, 7, 12, 8], fill=dark if a != "panda" else (250, 250, 250, 255))
+    if a in ("penguin", "chick", "enaga"):
+        d.polygon([(7, 9), (9, 9), (8, 11)], fill=(240, 150, 40, 255) if a != "enaga" else dark)
+    else:
+        d.rectangle([7, 9, 8, 10], fill=(235, 140, 150, 255) if a.startswith("cat") or a in ("rabbit", "pig", "axolotl") else dark)
+    save(im, f"item/hoodface_{a}")
+    return f"{NS}:item/hoodface_{a}"
+
+
+for a, (ja, en, fur, belly, ear, tl, wool, extra) in KIGU.items():
+    kid = f"kigurumi_{a}"
+    fur_c, belly_c = fur + (255,), belly + (255,)
+    # 服
+    o = Outfit(hash(kid) & 1023)
+    kigu_body(o, a, fur_c, belly_c)
+    o.save(kid)
+    # フード・しっぽ
+    tf = solid(f"kfur_{a}", fur, 5, hash(a) & 255)
+    tex = {"f": tf, "q": hood_face(a, fur), "i": solid(f"kinner_{a}", (240, 165, 175) if a != "axolotl" else (215, 80, 120), 4, 2),
+           "d": solid("kdark", (35, 35, 40), 3, 3), "t": T_TIPW}
+    m = {"textures": dict(tex, particle=tf), "elements": hood(ear), "render_type": "minecraft:cutout"}
+    wj(f"{A}/models/cosmetic/{kid}_hood.json", m)
+    has_tail = tl is not None
+    if has_tail:
+        els = enaga_tail() if tl == "enaga" else tail(tl, "f", "t" if a in ("fox", "wolf") else "f")
+        wj(f"{A}/models/cosmetic/{kid}_tail.json", {"textures": dict(tex, particle=tf), "elements": els, "render_type": "minecraft:cutout"})
+    # アイコン：動物の顔
+    im = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if ear in ("cat", "fox"):
+        d.polygon([(2, 1), (5, 4), (2, 6)], fill=fur_c); d.polygon([(13, 1), (10, 4), (13, 6)], fill=fur_c)
+    elif ear == "rabbit":
+        d.rectangle([4, 0, 5, 5], fill=fur_c); d.rectangle([10, 0, 11, 5], fill=fur_c)
+    elif ear in ("bear", "bear_black"):
+        c = (35, 35, 40, 255) if ear == "bear_black" else fur_c
+        d.ellipse([1, 2, 5, 6], fill=c); d.ellipse([10, 2, 14, 6], fill=c)
+    elif ear == "dog":
+        d.ellipse([0, 5, 4, 11], fill=shade(fur_c, 0.85)); d.ellipse([11, 5, 15, 11], fill=shade(fur_c, 0.85))
+    d.ellipse([2, 3, 13, 14], fill=fur_c, outline=shade(fur_c, 0.6))
+    d.ellipse([4, 6, 11, 13], fill=(240, 205, 175, 255))
+    d.point([(6, 8), (9, 8)], fill=(30, 25, 25, 255)); d.point([(7, 10), (8, 10)], fill=(200, 90, 90, 255))
+    save(im, f"item/{kid}")
+    wj(f"{A}/models/item/{kid}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/{kid}"}})
+    ITEMS.append({"id": kid, "slot": "cos_outfit", "kind": "kigurumi", "hides": ["head", "chest", "legs", "feet"], "tail": has_tail})
+    LANG_JA[f"item.{NS}.{kid}"] = f"{ja}の着ぐるみ"
+    LANG_EN[f"item.{NS}.{kid}"] = f"{en} Kigurumi"
+    RECIPES.append((kid, 1, ["WXW", "WWW", "W W"], {"W": f"minecraft:{wool}_wool", "X": extra}))
+
+
 # ============================================================ 出力
 SLOTS = {"cos_head": ("見た目：頭", "Look: Head", 300), "cos_face": ("見た目：顔", "Look: Face", 301),
          "cos_outfit": ("見た目：服", "Look: Outfit", 302), "cos_tail": ("見た目：しっぽ", "Look: Tail", 303)}

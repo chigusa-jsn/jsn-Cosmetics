@@ -77,8 +77,12 @@ footer{color:var(--sub);font-size:14px}
   <div class="room" id="room" role="img" aria-label="衣装を着たマネキン"></div>
 </div></header>
 <nav><div class="wrap">
-  <a href="#ears">耳</a><a href="#tail">しっぽ</a><a href="#hat">帽子・アクセ</a><a href="#face">顔</a><a href="#wa">和装</a><a href="#west">洋装</a>
+  <a href="#kigu">着ぐるみ</a><a href="#ears">耳</a><a href="#tail">しっぽ</a><a href="#hat">帽子・アクセ</a><a href="#face">顔</a><a href="#wa">和装</a><a href="#west">洋装</a>
 </div></nav>
+<section class="band" id="kigu"><div class="wrap">
+  <h2>着ぐるみ</h2><p class="lead">服の枠に1着入れるだけで全身が動物に。耳つきフードとしっぽつき。ヘルメットも含めて鎧の見た目は全部かくれます。</p>
+  <div class="grid" id="g-kigu"></div>
+</div></section>
 <section class="band" id="ears"><div class="wrap">
   <h2>動物の耳</h2><p class="lead">頭の枠。ヘルメットの見た目をかくします。</p>
   <div class="grid" id="g-ears"></div>
@@ -117,10 +121,10 @@ const variant=(t,names,gi,ti)=>`<div class="card wide" data-g="${gi}" data-t="${
   <button type="button" class="more" aria-expanded="false">全部見る</button>
   <div class="all">${t.ids.map((id,i)=>`<figure><img src="${D.img[id]}" alt=""><figcaption>${esc(names[i][0])}</figcaption></figure>`).join('')}</div>
 </div>`;
-for(const g of ['ears','tail','hat','face','wa','west'])document.getElementById('g-'+g).innerHTML=D[g].map(single).join('');
+for(const g of ['kigu','ears','tail','hat','face','wa','west'])document.getElementById('g-'+g).innerHTML=D[g].map(single).join('');
 /* 一面目の部屋：左奥から右手前へ並べる */
 const room=document.getElementById('room');
-const place=[['yukata_ai',-2,16,32],['maid',17,8,32],['kitsune_mimi',36,18,32],['miko',55,8,32],['sailor',72,16,32]];
+const place=[['yukata_ai',-2,16,32],['maid',17,8,32],['kigurumi_panda',36,18,32],['miko',55,8,32],['sailor',72,16,32]];
 room.innerHTML=place.map(([id,x,y,w])=>`<img src="${D.img[id]}" alt="" style="left:${x}%;top:${y}%;width:${w}%">`).join('');
 }
 </script>
