@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " W",
+  "SW"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:light_gray_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:ookami_shippo",
+  "count": 1
+ }
+}

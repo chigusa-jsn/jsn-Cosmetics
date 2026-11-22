@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "TTT",
+  "TGT",
+  "TTT"
+ ],
+ "key": {
+  "T": {
+   "item": "jsn_cosmetics:kitsune_shippo"
+  },
+  "G": {
+   "item": "minecraft:gold_ingot"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kyubi",
+  "count": 1
+ }
+}

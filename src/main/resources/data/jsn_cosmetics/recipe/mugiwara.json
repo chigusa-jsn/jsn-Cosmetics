@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "WWW",
+  "W W",
+  "R  "
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:wheat"
+  },
+  "R": {
+   "item": "minecraft:red_dye"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:mugiwara",
+  "count": 1
+ }
+}

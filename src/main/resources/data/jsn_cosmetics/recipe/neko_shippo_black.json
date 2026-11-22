@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  W",
+  " W ",
+  "S  "
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:neko_shippo_black",
+  "count": 1
+ }
+}

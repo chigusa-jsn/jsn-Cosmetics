@@ -1,0 +1,11 @@
+{
+ "entities": [
+  "minecraft:player"
+ ],
+ "slots": [
+  "cos_head",
+  "cos_face",
+  "cos_outfit",
+  "cos_tail"
+ ]
+}

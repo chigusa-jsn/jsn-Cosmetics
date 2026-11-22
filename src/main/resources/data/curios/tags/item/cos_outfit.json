@@ -1,0 +1,23 @@
+{
+ "replace": false,
+ "values": [
+  "jsn_cosmetics:yukata_ai",
+  "jsn_cosmetics:yukata_aka",
+  "jsn_cosmetics:yukata_asagao",
+  "jsn_cosmetics:furisode",
+  "jsn_cosmetics:jinbei",
+  "jsn_cosmetics:happi",
+  "jsn_cosmetics:miko",
+  "jsn_cosmetics:ninja",
+  "jsn_cosmetics:maid",
+  "jsn_cosmetics:shitsuji",
+  "jsn_cosmetics:sailor",
+  "jsn_cosmetics:gakuran",
+  "jsn_cosmetics:hoodie_gray",
+  "jsn_cosmetics:hoodie_pink",
+  "jsn_cosmetics:hoodie_black",
+  "jsn_cosmetics:dress_pink",
+  "jsn_cosmetics:dress_blue",
+  "jsn_cosmetics:santa"
+ ]
+}

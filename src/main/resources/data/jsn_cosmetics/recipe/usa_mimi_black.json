@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "W W",
+  "SCS"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "C": {
+   "item": "minecraft:carrot"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:usa_mimi_black",
+  "count": 1
+ }
+}

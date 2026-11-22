@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "SBS"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:orange_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "B": {
+   "item": "minecraft:sweet_berries"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kitsune_mimi",
+  "count": 1
+ }
+}

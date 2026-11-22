@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BWB",
+  "BWB",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:black_wool"
+  },
+  "W": {
+   "item": "minecraft:white_wool"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:maid",
+  "count": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PDP",
+  "S S"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:poppy"
+  },
+  "D": {
+   "item": "minecraft:dandelion"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:hana_kanmuri",
+  "count": 1
+ }
+}

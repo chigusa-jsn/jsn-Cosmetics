@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  W",
+  "RRR",
+  "WWW"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:white_wool"
+  },
+  "R": {
+   "item": "minecraft:red_wool"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:santa_boushi",
+  "count": 1
+ }
+}

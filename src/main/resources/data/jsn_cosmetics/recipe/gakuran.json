@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BGB",
+  "BBB",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:black_wool"
+  },
+  "G": {
+   "item": "minecraft:gold_nugget"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:gakuran",
+  "count": 1
+ }
+}

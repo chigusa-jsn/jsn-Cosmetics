@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "jsn_cosmetics:neko_shippo_white",
+  "jsn_cosmetics:neko_shippo_black",
+  "jsn_cosmetics:neko_shippo_gray",
+  "jsn_cosmetics:neko_shippo_brown",
+  "jsn_cosmetics:kitsune_shippo",
+  "jsn_cosmetics:kyubi",
+  "jsn_cosmetics:usagi_shippo",
+  "jsn_cosmetics:inu_shippo",
+  "jsn_cosmetics:ookami_shippo",
+  "jsn_cosmetics:kuma_shippo"
+ ]
+}

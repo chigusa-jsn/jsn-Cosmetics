@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PXP",
+  " S "
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "X": {
+   "item": "minecraft:brown_dye"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:hyottoko_men",
+  "count": 1
+ }
+}

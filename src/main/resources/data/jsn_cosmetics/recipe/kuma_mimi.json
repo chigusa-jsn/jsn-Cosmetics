@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "SHS"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:brown_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "H": {
+   "item": "minecraft:honeycomb"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kuma_mimi",
+  "count": 1
+ }
+}

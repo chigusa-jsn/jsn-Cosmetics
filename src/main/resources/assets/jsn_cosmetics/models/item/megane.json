@@ -1,0 +1,282 @@
+{
+ "textures": {
+  "g": "jsn_cosmetics:item/glasses",
+  "k": "jsn_cosmetics:item/black_cloth",
+  "particle": "jsn_cosmetics:item/glasses"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    3,
+    3.8
+   ],
+   "to": [
+    12,
+    6,
+    3.85
+   ],
+   "faces": {
+    "north": {
+     "texture": "#g",
+     "uv": [
+      0,
+      3,
+      16,
+      9
+     ]
+    },
+    "south": {
+     "texture": "#g",
+     "uv": [
+      0,
+      3,
+      16,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3.7,
+    4.5,
+    3.8
+   ],
+   "to": [
+    3.8,
+    5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      11,
+      12.3,
+      11.5
+     ]
+    },
+    "south": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      11,
+      3.8,
+      11.5
+     ]
+    },
+    "east": {
+     "texture": "#k",
+     "uv": [
+      7,
+      11,
+      12.2,
+      11.5
+     ]
+    },
+    "west": {
+     "texture": "#k",
+     "uv": [
+      3.8,
+      11,
+      9,
+      11.5
+     ]
+    },
+    "up": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      3.8,
+      3.8,
+      9
+     ]
+    },
+    "down": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      7,
+      3.8,
+      12.2
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    12.2,
+    4.5,
+    3.8
+   ],
+   "to": [
+    12.3,
+    5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      11,
+      3.8,
+      11.5
+     ]
+    },
+    "south": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      11,
+      12.3,
+      11.5
+     ]
+    },
+    "east": {
+     "texture": "#k",
+     "uv": [
+      7,
+      11,
+      12.2,
+      11.5
+     ]
+    },
+    "west": {
+     "texture": "#k",
+     "uv": [
+      3.8,
+      11,
+      9,
+      11.5
+     ]
+    },
+    "up": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      3.8,
+      12.3,
+      9
+     ]
+    },
+    "down": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      7,
+      12.3,
+      12.2
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -2,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    1,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    -2,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

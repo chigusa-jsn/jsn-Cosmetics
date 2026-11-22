@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " D ",
+  "NNN"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "N": {
+   "item": "minecraft:iron_nugget"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:tiara",
+  "count": 1
+ }
+}

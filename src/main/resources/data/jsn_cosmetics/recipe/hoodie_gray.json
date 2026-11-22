@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "WSW",
+  "WWW"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:gray_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:hoodie_gray",
+  "count": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  W",
+  " WB",
+  "S  "
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:orange_wool"
+  },
+  "B": {
+   "item": "minecraft:white_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:kitsune_shippo",
+  "count": 1
+ }
+}

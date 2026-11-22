@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " W",
+  "SB"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:brown_wool"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "B": {
+   "item": "minecraft:bone"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:inu_shippo",
+  "count": 1
+ }
+}

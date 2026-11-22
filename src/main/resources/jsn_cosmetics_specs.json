@@ -1,0 +1,445 @@
+{
+ "items": [
+  {
+   "id": "neko_mimi_white",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "neko_mimi_black",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "neko_mimi_brown",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "neko_mimi_gray",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "kitsune_mimi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "ookami_mimi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "usa_mimi_white",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "usa_mimi_black",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "inu_mimi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "kuma_mimi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "mugiwara",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "beret",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "majo_boushi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "silk_hat",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "oukan",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "tiara",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "hana_kanmuri",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "ribbon_red",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "ribbon_pink",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "hachimaki",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "tenshi_no_wa",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "santa_boushi",
+   "slot": "cos_head",
+   "kind": "model",
+   "hides": [
+    "head"
+   ]
+  },
+  {
+   "id": "megane",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "sunglasses",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "kitsune_men",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "okame_men",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "hyottoko_men",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "tengu_men",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "mask",
+   "slot": "cos_face",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "neko_shippo_white",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "neko_shippo_black",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "neko_shippo_gray",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "neko_shippo_brown",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "kitsune_shippo",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "kyubi",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "usagi_shippo",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "inu_shippo",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "ookami_shippo",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "kuma_shippo",
+   "slot": "cos_tail",
+   "kind": "model",
+   "hides": []
+  },
+  {
+   "id": "yukata_ai",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "yukata_aka",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "yukata_asagao",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "furisode",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "jinbei",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "happi",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest"
+   ]
+  },
+  {
+   "id": "miko",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "ninja",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "maid",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "shitsuji",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "sailor",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "gakuran",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "hoodie_gray",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest"
+   ]
+  },
+  {
+   "id": "hoodie_pink",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest"
+   ]
+  },
+  {
+   "id": "hoodie_black",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest"
+   ]
+  },
+  {
+   "id": "dress_pink",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "dress_blue",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  },
+  {
+   "id": "santa",
+   "slot": "cos_outfit",
+   "kind": "outfit",
+   "hides": [
+    "chest",
+    "legs",
+    "feet"
+   ]
+  }
+ ]
+}

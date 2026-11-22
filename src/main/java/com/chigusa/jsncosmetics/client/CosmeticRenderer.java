@@ -1,0 +1,72 @@
+package com.chigusa.jsncosmetics.client;
+
+import com.chigusa.jsncosmetics.JsnCosmetics;
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.model.EntityModel;
+import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.Sheets;
+import net.minecraft.client.renderer.entity.RenderLayerParent;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.neoforge.client.model.data.ModelData;
+import top.theillusivec4.curios.api.SlotContext;
+import top.theillusivec4.curios.api.client.ICurioRenderer;
+
+/**
+ * 衣装を体にくっつけて描く。
+ * ・耳・帽子・お面：頭の動きについていく
+ * ・しっぽ：腰についていき、ゆらゆらゆれる
+ * ・服：体全体にかぶせる（スキンと同じ並びのテクスチャ）
+ */
+public class CosmeticRenderer implements ICurioRenderer {
+    private final JsnCosmetics.Spec spec;
+    private HumanoidModel<LivingEntity> outfit;
+
+    public CosmeticRenderer(JsnCosmetics.Spec spec) {
+        this.spec = spec;
+    }
+
+    @Override
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    public <T extends LivingEntity, M extends EntityModel<T>> void render(ItemStack stack, SlotContext ctx, PoseStack pose,
+                                                                          RenderLayerParent<T, M> parent, MultiBufferSource buffers, int light,
+                                                                          float limbSwing, float limbSwingAmount, float partialTicks,
+                                                                          float ageInTicks, float netHeadYaw, float headPitch) {
+        if (!(parent.getModel() instanceof HumanoidModel<?> hm)) return;
+        if (spec.kind().equals("outfit")) {
+            if (outfit == null) outfit = new HumanoidModel<>(Minecraft.getInstance().getEntityModels().bakeLayer(CosmeticsClient.OUTFIT));
+            ((HumanoidModel) hm).copyPropertiesTo(outfit);
+            outfit.setAllVisible(true);
+            ResourceLocation tex = ResourceLocation.fromNamespaceAndPath(JsnCosmetics.MODID, "textures/outfit/" + spec.id() + ".png");
+            outfit.renderToBuffer(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(tex)), light, OverlayTexture.NO_OVERLAY);
+            return;
+        }
+        BakedModel model = Minecraft.getInstance().getModelManager().getModel(CosmeticsClient.model(spec.id()));
+        pose.pushPose();
+        if (spec.slot().equals("cos_tail")) {
+            hm.body.translateAndRotate(pose);
+            pose.mulPose(Axis.ZP.rotationDegrees(180));
+            pose.translate(-0.5, -0.75, -0.5);
+            // 腰のつけ根（8, 1, 10）を中心にゆらす。歩くと大きくゆれる
+            float sway = (float) Math.sin(ageInTicks * 0.09f) * 9f + (float) Math.sin(limbSwing * 0.6f) * limbSwingAmount * 18f;
+            pose.translate(0.5, 1 / 16f, 10 / 16f);
+            pose.mulPose(Axis.YP.rotationDegrees(sway));
+            pose.mulPose(Axis.XP.rotationDegrees(-limbSwingAmount * 15f));
+            pose.translate(-0.5, -1 / 16f, -10 / 16f);
+        } else {
+            hm.head.translateAndRotate(pose);
+            pose.mulPose(Axis.ZP.rotationDegrees(180));
+            pose.translate(-0.5, 0, -0.5);
+        }
+        Minecraft.getInstance().getBlockRenderer().getModelRenderer().renderModel(pose.last(), buffers.getBuffer(Sheets.cutoutBlockSheet()),
+                null, model, 1f, 1f, 1f, light, OverlayTexture.NO_OVERLAY, ModelData.EMPTY, null);
+        pose.popPose();
+    }
+}

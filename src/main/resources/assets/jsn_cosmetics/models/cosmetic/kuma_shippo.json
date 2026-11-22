@@ -1,0 +1,78 @@
+{
+ "textures": {
+  "f": "jsn_cosmetics:item/fur_bear",
+  "t": "jsn_cosmetics:item/tip_white",
+  "particle": "jsn_cosmetics:item/fur_bear"
+ },
+ "elements": [
+  {
+   "from": [
+    7.3,
+    0.5,
+    10
+   ],
+   "to": [
+    8.7,
+    1.9,
+    11.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      14.1,
+      8.7,
+      15.5
+     ]
+    },
+    "south": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      14.1,
+      8.7,
+      15.5
+     ]
+    },
+    "east": {
+     "texture": "#f",
+     "uv": [
+      4.8,
+      14.1,
+      6,
+      15.5
+     ]
+    },
+    "west": {
+     "texture": "#f",
+     "uv": [
+      10,
+      14.1,
+      11.2,
+      15.5
+     ]
+    },
+    "up": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      10,
+      8.7,
+      11.2
+     ]
+    },
+    "down": {
+     "texture": "#f",
+     "uv": [
+      7.3,
+      4.8,
+      8.7,
+      6
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

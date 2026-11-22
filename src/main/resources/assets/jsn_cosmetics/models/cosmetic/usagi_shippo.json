@@ -1,0 +1,78 @@
+{
+ "textures": {
+  "f": "jsn_cosmetics:item/fur_rabbit_white",
+  "t": "jsn_cosmetics:item/tip_white",
+  "particle": "jsn_cosmetics:item/fur_rabbit_white"
+ },
+ "elements": [
+  {
+   "from": [
+    6.8,
+    0,
+    10
+   ],
+   "to": [
+    9.2,
+    2.4,
+    11.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#f",
+     "uv": [
+      6.8,
+      13.6,
+      9.2,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#f",
+     "uv": [
+      6.8,
+      13.6,
+      9.2,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#f",
+     "uv": [
+      4.4,
+      13.6,
+      6,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#f",
+     "uv": [
+      10,
+      13.6,
+      11.6,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#f",
+     "uv": [
+      6.8,
+      10,
+      9.2,
+      11.6
+     ]
+    },
+    "down": {
+     "texture": "#f",
+     "uv": [
+      6.8,
+      4.4,
+      9.2,
+      6
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

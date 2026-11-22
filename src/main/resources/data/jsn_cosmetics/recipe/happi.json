@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "BWB",
+  "W W"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:blue_wool"
+  },
+  "B": {
+   "item": "minecraft:white_wool"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:happi",
+  "count": 1
+ }
+}

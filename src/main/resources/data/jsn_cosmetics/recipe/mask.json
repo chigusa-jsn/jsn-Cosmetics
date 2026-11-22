@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SWS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "W": {
+   "item": "minecraft:white_carpet"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:mask",
+  "count": 1
+ }
+}

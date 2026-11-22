@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "WBW",
+  "WWW"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:blue_wool"
+  },
+  "B": {
+   "item": "minecraft:yellow_wool"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:yukata_ai",
+  "count": 1
+ }
+}

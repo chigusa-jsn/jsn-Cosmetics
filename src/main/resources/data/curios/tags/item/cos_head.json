@@ -1,0 +1,27 @@
+{
+ "replace": false,
+ "values": [
+  "jsn_cosmetics:neko_mimi_white",
+  "jsn_cosmetics:neko_mimi_black",
+  "jsn_cosmetics:neko_mimi_brown",
+  "jsn_cosmetics:neko_mimi_gray",
+  "jsn_cosmetics:kitsune_mimi",
+  "jsn_cosmetics:ookami_mimi",
+  "jsn_cosmetics:usa_mimi_white",
+  "jsn_cosmetics:usa_mimi_black",
+  "jsn_cosmetics:inu_mimi",
+  "jsn_cosmetics:kuma_mimi",
+  "jsn_cosmetics:mugiwara",
+  "jsn_cosmetics:beret",
+  "jsn_cosmetics:majo_boushi",
+  "jsn_cosmetics:silk_hat",
+  "jsn_cosmetics:oukan",
+  "jsn_cosmetics:tiara",
+  "jsn_cosmetics:hana_kanmuri",
+  "jsn_cosmetics:ribbon_red",
+  "jsn_cosmetics:ribbon_pink",
+  "jsn_cosmetics:hachimaki",
+  "jsn_cosmetics:tenshi_no_wa",
+  "jsn_cosmetics:santa_boushi"
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "textures": {
+  "g": "jsn_cosmetics:item/sunglasses",
+  "k": "jsn_cosmetics:item/black_cloth",
+  "particle": "jsn_cosmetics:item/sunglasses"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    3,
+    3.8
+   ],
+   "to": [
+    12,
+    6,
+    3.85
+   ],
+   "faces": {
+    "north": {
+     "texture": "#g",
+     "uv": [
+      0,
+      3,
+      16,
+      9
+     ]
+    },
+    "south": {
+     "texture": "#g",
+     "uv": [
+      0,
+      3,
+      16,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3.7,
+    4.5,
+    3.8
+   ],
+   "to": [
+    3.8,
+    5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      11,
+      12.3,
+      11.5
+     ]
+    },
+    "south": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      11,
+      3.8,
+      11.5
+     ]
+    },
+    "east": {
+     "texture": "#k",
+     "uv": [
+      7,
+      11,
+      12.2,
+      11.5
+     ]
+    },
+    "west": {
+     "texture": "#k",
+     "uv": [
+      3.8,
+      11,
+      9,
+      11.5
+     ]
+    },
+    "up": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      3.8,
+      3.8,
+      9
+     ]
+    },
+    "down": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      7,
+      3.8,
+      12.2
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    12.2,
+    4.5,
+    3.8
+   ],
+   "to": [
+    12.3,
+    5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#k",
+     "uv": [
+      3.7,
+      11,
+      3.8,
+      11.5
+     ]
+    },
+    "south": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      11,
+      12.3,
+      11.5
+     ]
+    },
+    "east": {
+     "texture": "#k",
+     "uv": [
+      7,
+      11,
+      12.2,
+      11.5
+     ]
+    },
+    "west": {
+     "texture": "#k",
+     "uv": [
+      3.8,
+      11,
+      9,
+      11.5
+     ]
+    },
+    "up": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      3.8,
+      12.3,
+      9
+     ]
+    },
+    "down": {
+     "texture": "#k",
+     "uv": [
+      12.2,
+      7,
+      12.3,
+      12.2
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}
