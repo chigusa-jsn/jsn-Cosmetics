@@ -32,7 +32,11 @@ public final class CosmeticsClient {
     @SubscribeEvent
     public static void models(ModelEvent.RegisterAdditional e) {
         for (JsnCosmetics.Spec s : JsnCosmetics.SPECS) {
-            if (s.kind().equals("model")) e.register(model(s.id()));
+            if (s.kind().equals("model") || s.kind().startsWith("back_") && !s.kind().equals("back_wings")) e.register(model(s.id()));
+            if (s.kind().equals("back_wings")) {
+                e.register(model(s.id() + "_l"));
+                e.register(model(s.id() + "_r"));
+            }
             if (s.kind().equals("kigurumi")) {
                 e.register(model(s.id() + "_hood"));
                 if (s.tail()) e.register(model(s.id() + "_tail"));

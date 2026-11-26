@@ -1,0 +1,146 @@
+{
+ "textures": {
+  "w": "jsn_cosmetics:back/fallen_wing",
+  "e": "jsn_cosmetics:back/fallen_wing2",
+  "particle": "jsn_cosmetics:back/fallen_wing"
+ },
+ "elements": [
+  {
+   "from": [
+    -10,
+    -4,
+    10.8
+   ],
+   "to": [
+    7.6,
+    16,
+    11.100000000000001
+   ],
+   "faces": {
+    "north": {
+     "texture": "#w",
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      16,
+      0.25
+     ]
+    },
+    "down": {
+     "texture": "#w",
+     "uv": [
+      0,
+      15.75,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    -6,
+    -6,
+    11.4
+   ],
+   "to": [
+    7.0,
+    10,
+    11.700000000000001
+   ],
+   "faces": {
+    "north": {
+     "texture": "#e",
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#e",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#e",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#e",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#e",
+     "uv": [
+      0,
+      0,
+      16,
+      0.25
+     ]
+    },
+    "down": {
+     "texture": "#e",
+     "uv": [
+      0,
+      15.75,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

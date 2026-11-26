@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:white_wool"
+  },
+  "C": {
+   "item": "jsnboss:gale_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:gale_scarf",
+  "count": 1
+ }
+}

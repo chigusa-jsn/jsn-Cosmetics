@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:mossy_cobblestone"
+  },
+  "C": {
+   "item": "jsnboss:boulder_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:boulder_shell",
+  "count": 1
+ }
+}

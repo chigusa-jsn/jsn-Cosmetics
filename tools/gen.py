@@ -735,6 +735,8 @@ for a, (ja, en, fur, belly, ear, tl, wool, extra) in KIGU.items():
 # ============================================================ 出力
 SLOTS = {"cos_head": ("見た目：頭", "Look: Head", 300), "cos_face": ("見た目：顔", "Look: Face", 301),
          "cos_outfit": ("見た目：服", "Look: Outfit", 302), "cos_tail": ("見た目：しっぽ", "Look: Tail", 303)}
+# 背中（マント・翼）：tools/back.py
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "back.py"), encoding="utf-8").read())
 for sid, (ja, en, order) in SLOTS.items():
     wj(f"{D}/curios/slots/{sid}.json", {"size": 1, "order": order, "add_cosmetic": False, "use_native_gui": True, "render_toggle": True})
     wj(f"{RES}/data/curios/tags/item/{sid}.json", {"replace": False, "values": [f"{NS}:{i['id']}" for i in ITEMS if i["slot"] == sid]})
@@ -757,4 +759,4 @@ LANG_EN.update({"itemGroup.jsn_cosmetics": "jsn Cosmetics", "tooltip.jsn_cosmeti
 wj(f"{A}/lang/ja_jp.json", LANG_JA)
 wj(f"{A}/lang/en_us.json", LANG_EN)
 wj(f"{RES}/jsn_cosmetics_specs.json", {"items": ITEMS})
-print(f"衣装 {len(ITEMS)}（頭 {sum(i['slot'] == 'cos_head' for i in ITEMS)}・顔 {sum(i['slot'] == 'cos_face' for i in ITEMS)}・服 {sum(i['slot'] == 'cos_outfit' for i in ITEMS)}・しっぽ {sum(i['slot'] == 'cos_tail' for i in ITEMS)}）")
+print(f"衣装 {len(ITEMS)}（頭 {sum(i['slot'] == 'cos_head' for i in ITEMS)}・顔 {sum(i['slot'] == 'cos_face' for i in ITEMS)}・服 {sum(i['slot'] == 'cos_outfit' for i in ITEMS)}・しっぽ {sum(i['slot'] == 'cos_tail' for i in ITEMS)}・背中 {sum(i['slot'] == 'cos_back' for i in ITEMS)}）")

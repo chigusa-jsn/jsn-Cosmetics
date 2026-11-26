@@ -47,6 +47,7 @@ public class CosmeticRenderer implements ICurioRenderer {
                 head(hm, pose, buffers, light, spec.id() + "_hood");
                 if (spec.tail()) tail(hm, pose, buffers, light, spec.id() + "_tail", limbSwing, limbSwingAmount, ageInTicks);
             }
+            case "back_cape", "back_wings", "back_float", "back_static" -> back(hm, pose, buffers, light, limbSwingAmount, ageInTicks);
             default -> {
                 if (spec.slot().equals("cos_tail")) tail(hm, pose, buffers, light, spec.id(), limbSwing, limbSwingAmount, ageInTicks);
                 else head(hm, pose, buffers, light, spec.id());
@@ -85,6 +86,49 @@ public class CosmeticRenderer implements ICurioRenderer {
         pose.mulPose(Axis.YP.rotationDegrees(sway));
         pose.mulPose(Axis.XP.rotationDegrees(-limbSwingAmount * 15f));
         pose.translate(-0.5, -1 / 16f, -10 / 16f);
+        draw(pose, buffers, light, model);
+        pose.popPose();
+    }
+
+    /**
+     * 背中について動く。
+     * ・マント：肩を軸に、歩くほど後ろへなびく
+     * ・翼：左右それぞれ背中を軸に、ゆっくり羽ばたく
+     * ・浮かぶ飾り：ふわふわ上下する
+     */
+    private void back(HumanoidModel<?> hm, PoseStack pose, MultiBufferSource buffers, int light, float limbSwingAmount, float ageInTicks) {
+        pose.pushPose();
+        hm.body.translateAndRotate(pose);
+        pose.mulPose(Axis.ZP.rotationDegrees(180));
+        pose.translate(-0.5, -0.75, -0.5);
+        String id = spec.id();
+        switch (spec.kind()) {
+            case "back_cape" -> {
+                float a = Math.min(55f, 6f + limbSwingAmount * 40f) + (float) Math.sin(ageInTicks * 0.08f) * 2f;
+                pose.translate(0, 12 / 16f, 10.4f / 16f);
+                pose.mulPose(Axis.XP.rotationDegrees(-a));
+                pose.translate(0, -12 / 16f, -10.4f / 16f);
+                draw(pose, buffers, light, id);
+            }
+            case "back_wings" -> {
+                float fold = 22f + (float) Math.sin(ageInTicks * 0.12f) * 10f + limbSwingAmount * 8f;
+                wing(pose, buffers, light, id + "_l", 7.6f, fold);
+                wing(pose, buffers, light, id + "_r", 8.4f, -fold);
+            }
+            case "back_float" -> {
+                pose.translate(0, Math.sin(ageInTicks * 0.1f) * 0.6f / 16f, 0);
+                draw(pose, buffers, light, id);
+            }
+            default -> draw(pose, buffers, light, id);
+        }
+        pose.popPose();
+    }
+
+    private static void wing(PoseStack pose, MultiBufferSource buffers, int light, String model, float px, float deg) {
+        pose.pushPose();
+        pose.translate(px / 16f, 0, 10.8f / 16f);
+        pose.mulPose(Axis.YP.rotationDegrees(deg));
+        pose.translate(-px / 16f, 0, -10.8f / 16f);
         draw(pose, buffers, light, model);
         pose.popPose();
     }

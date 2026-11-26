@@ -1,0 +1,20 @@
+{
+ "replace": false,
+ "values": [
+  "jsn_cosmetics:crimson_cape",
+  "jsn_cosmetics:royal_cape",
+  "jsn_cosmetics:abyss_cape",
+  "jsn_cosmetics:thunder_cape",
+  "jsn_cosmetics:verdant_cape",
+  "jsn_cosmetics:wolf_cape",
+  "jsn_cosmetics:gale_scarf",
+  "jsn_cosmetics:frost_wings",
+  "jsn_cosmetics:void_wings",
+  "jsn_cosmetics:fallen_wings",
+  "jsn_cosmetics:spirit_wings",
+  "jsn_cosmetics:blade_wings",
+  "jsn_cosmetics:foxfire_ring",
+  "jsn_cosmetics:boulder_shell",
+  "jsn_cosmetics:mecha_legs"
+ ]
+}

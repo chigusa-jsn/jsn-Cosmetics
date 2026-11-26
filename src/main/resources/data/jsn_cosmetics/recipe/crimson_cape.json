@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:black_wool"
+  },
+  "C": {
+   "item": "jsnboss:crimson_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:crimson_cape",
+  "count": 1
+ }
+}

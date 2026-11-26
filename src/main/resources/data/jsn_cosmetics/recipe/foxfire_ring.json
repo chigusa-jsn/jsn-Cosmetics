@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "C": {
+   "item": "jsnboss:foxfire_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:foxfire_ring",
+  "count": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:chain"
+  },
+  "C": {
+   "item": "jsnboss:chain_wolf_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:wolf_cape",
+  "count": 1
+ }
+}

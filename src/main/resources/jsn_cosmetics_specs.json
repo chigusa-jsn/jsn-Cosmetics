@@ -680,6 +680,96 @@
     "feet"
    ],
    "tail": false
+  },
+  {
+   "id": "crimson_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "royal_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "abyss_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "thunder_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "verdant_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "wolf_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "gale_scarf",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "frost_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "void_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "fallen_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "spirit_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "blade_wings",
+   "slot": "cos_back",
+   "kind": "back_float",
+   "hides": []
+  },
+  {
+   "id": "foxfire_ring",
+   "slot": "cos_back",
+   "kind": "back_float",
+   "hides": []
+  },
+  {
+   "id": "boulder_shell",
+   "slot": "cos_back",
+   "kind": "back_static",
+   "hides": []
+  },
+  {
+   "id": "mecha_legs",
+   "slot": "cos_back",
+   "kind": "back_static",
+   "hides": []
   }
  ]
 }

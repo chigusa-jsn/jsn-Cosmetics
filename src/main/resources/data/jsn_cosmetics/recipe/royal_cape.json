@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:purple_wool"
+  },
+  "C": {
+   "item": "jsnboss:corpse_king_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:royal_cape",
+  "count": 1
+ }
+}
