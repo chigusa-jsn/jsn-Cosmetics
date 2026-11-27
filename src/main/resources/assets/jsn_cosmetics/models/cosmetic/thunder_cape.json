@@ -1,8 +1,8 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/thunder_cape",
-  "k": "jsn_cosmetics:back/thunder_mane",
-  "particle": "jsn_cosmetics:back/thunder_cape"
+  "c": "jsn_cosmetics:item/back/thunder_cape",
+  "k": "jsn_cosmetics:item/back/thunder_mane",
+  "particle": "jsn_cosmetics:item/back/thunder_cape"
  },
  "elements": [
   {

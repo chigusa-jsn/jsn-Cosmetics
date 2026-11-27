@@ -1,8 +1,8 @@
 {
  "textures": {
-  "w": "jsn_cosmetics:back/fallen_wing",
-  "e": "jsn_cosmetics:back/fallen_wing2",
-  "particle": "jsn_cosmetics:back/fallen_wing"
+  "w": "jsn_cosmetics:item/back/fallen_wing",
+  "e": "jsn_cosmetics:item/back/fallen_wing2",
+  "particle": "jsn_cosmetics:item/back/fallen_wing"
  },
  "elements": [
   {

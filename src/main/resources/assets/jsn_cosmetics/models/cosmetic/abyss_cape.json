@@ -1,8 +1,8 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/abyss_cape",
-  "k": "jsn_cosmetics:back/abyss_collar",
-  "particle": "jsn_cosmetics:back/abyss_cape"
+  "c": "jsn_cosmetics:item/back/abyss_cape",
+  "k": "jsn_cosmetics:item/back/abyss_collar",
+  "particle": "jsn_cosmetics:item/back/abyss_cape"
  },
  "elements": [
   {

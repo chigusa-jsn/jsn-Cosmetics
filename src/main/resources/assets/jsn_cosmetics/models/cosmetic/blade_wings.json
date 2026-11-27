@@ -1,9 +1,9 @@
 {
  "textures": {
-  "s": "jsn_cosmetics:back/blade_steel",
-  "r": "jsn_cosmetics:back/blade_red",
-  "h": "jsn_cosmetics:back/blade_hilt",
-  "particle": "jsn_cosmetics:back/blade_steel"
+  "s": "jsn_cosmetics:item/back/blade_steel",
+  "r": "jsn_cosmetics:item/back/blade_red",
+  "h": "jsn_cosmetics:item/back/blade_hilt",
+  "particle": "jsn_cosmetics:item/back/blade_steel"
  },
  "elements": [
   {

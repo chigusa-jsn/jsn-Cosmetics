@@ -1,10 +1,10 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/wolf_pelt",
-  "k": "jsn_cosmetics:back/wolf_ruff",
-  "g": "jsn_cosmetics:back/wolf_chain",
-  "o": "jsn_cosmetics:back/wolf_gold",
-  "particle": "jsn_cosmetics:back/wolf_pelt"
+  "c": "jsn_cosmetics:item/back/wolf_pelt",
+  "k": "jsn_cosmetics:item/back/wolf_ruff",
+  "g": "jsn_cosmetics:item/back/wolf_chain",
+  "o": "jsn_cosmetics:item/back/wolf_gold",
+  "particle": "jsn_cosmetics:item/back/wolf_pelt"
  },
  "elements": [
   {

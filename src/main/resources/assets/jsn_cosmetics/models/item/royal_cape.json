@@ -1,8 +1,8 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/royal_cape",
-  "k": "jsn_cosmetics:back/royal_ermine",
-  "particle": "jsn_cosmetics:back/royal_cape"
+  "c": "jsn_cosmetics:item/back/royal_cape",
+  "k": "jsn_cosmetics:item/back/royal_ermine",
+  "particle": "jsn_cosmetics:item/back/royal_cape"
  },
  "elements": [
   {

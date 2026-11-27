@@ -1,7 +1,7 @@
 {
  "textures": {
-  "w": "jsn_cosmetics:back/void_wing",
-  "particle": "jsn_cosmetics:back/void_wing"
+  "w": "jsn_cosmetics:item/back/void_wing",
+  "particle": "jsn_cosmetics:item/back/void_wing"
  },
  "elements": [
   {

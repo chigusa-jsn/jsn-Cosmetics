@@ -13,10 +13,10 @@ BACK = []   # (id, kind, models{suffix: elements}, textures)
 def tex32(name, paint, bg=(0, 0, 0, 0)):
     im = Image.new("RGBA", (32, 32), bg)
     paint(im, ImageDraw.Draw(im))
-    p = f"{A}/textures/back/{name}.png"
+    p = f"{A}/textures/item/back/{name}.png"
     os.makedirs(os.path.dirname(p), exist_ok=True)
     im.save(p)
-    return f"{NS}:back/{name}"
+    return f"{NS}:item/back/{name}"
 
 
 def rgb(s, a=255):

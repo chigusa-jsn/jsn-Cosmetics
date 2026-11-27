@@ -1,8 +1,8 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/crimson_cape",
-  "k": "jsn_cosmetics:back/crimson_collar",
-  "particle": "jsn_cosmetics:back/crimson_cape"
+  "c": "jsn_cosmetics:item/back/crimson_cape",
+  "k": "jsn_cosmetics:item/back/crimson_collar",
+  "particle": "jsn_cosmetics:item/back/crimson_cape"
  },
  "elements": [
   {

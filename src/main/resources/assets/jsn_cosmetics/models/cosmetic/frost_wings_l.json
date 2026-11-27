@@ -1,8 +1,8 @@
 {
  "textures": {
-  "w": "jsn_cosmetics:back/frost_wing",
-  "i": "jsn_cosmetics:back/frost_ice",
-  "particle": "jsn_cosmetics:back/frost_wing"
+  "w": "jsn_cosmetics:item/back/frost_wing",
+  "i": "jsn_cosmetics:item/back/frost_ice",
+  "particle": "jsn_cosmetics:item/back/frost_wing"
  },
  "elements": [
   {

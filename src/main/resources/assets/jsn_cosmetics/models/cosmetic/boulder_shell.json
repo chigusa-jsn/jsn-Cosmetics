@@ -1,9 +1,9 @@
 {
  "textures": {
-  "r": "jsn_cosmetics:back/boulder_rock",
-  "m": "jsn_cosmetics:back/boulder_moss",
-  "g": "jsn_cosmetics:back/boulder_gem",
-  "particle": "jsn_cosmetics:back/boulder_rock"
+  "r": "jsn_cosmetics:item/back/boulder_rock",
+  "m": "jsn_cosmetics:item/back/boulder_moss",
+  "g": "jsn_cosmetics:item/back/boulder_gem",
+  "particle": "jsn_cosmetics:item/back/boulder_rock"
  },
  "elements": [
   {

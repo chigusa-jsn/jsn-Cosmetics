@@ -1,7 +1,7 @@
 {
  "textures": {
-  "f": "jsn_cosmetics:back/foxfire_flame",
-  "particle": "jsn_cosmetics:back/foxfire_flame"
+  "f": "jsn_cosmetics:item/back/foxfire_flame",
+  "particle": "jsn_cosmetics:item/back/foxfire_flame"
  },
  "elements": [
   {

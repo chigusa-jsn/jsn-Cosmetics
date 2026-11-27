@@ -1,10 +1,10 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/verdant_cape",
-  "k": "jsn_cosmetics:back/verdant_moss",
-  "v": "jsn_cosmetics:back/verdant_vine",
-  "f": "jsn_cosmetics:back/verdant_flower",
-  "particle": "jsn_cosmetics:back/verdant_cape"
+  "c": "jsn_cosmetics:item/back/verdant_cape",
+  "k": "jsn_cosmetics:item/back/verdant_moss",
+  "v": "jsn_cosmetics:item/back/verdant_vine",
+  "f": "jsn_cosmetics:item/back/verdant_flower",
+  "particle": "jsn_cosmetics:item/back/verdant_cape"
  },
  "elements": [
   {

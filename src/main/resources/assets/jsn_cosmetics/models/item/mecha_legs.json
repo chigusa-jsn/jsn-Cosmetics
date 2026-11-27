@@ -1,9 +1,9 @@
 {
  "textures": {
-  "m": "jsn_cosmetics:back/mecha_plate",
-  "o": "jsn_cosmetics:back/mecha_orange",
-  "d": "jsn_cosmetics:back/mecha_dark",
-  "particle": "jsn_cosmetics:back/mecha_plate"
+  "m": "jsn_cosmetics:item/back/mecha_plate",
+  "o": "jsn_cosmetics:item/back/mecha_orange",
+  "d": "jsn_cosmetics:item/back/mecha_dark",
+  "particle": "jsn_cosmetics:item/back/mecha_plate"
  },
  "elements": [
   {

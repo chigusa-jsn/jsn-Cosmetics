@@ -1,7 +1,7 @@
 {
  "textures": {
-  "c": "jsn_cosmetics:back/gale_scarf",
-  "particle": "jsn_cosmetics:back/gale_scarf"
+  "c": "jsn_cosmetics:item/back/gale_scarf",
+  "particle": "jsn_cosmetics:item/back/gale_scarf"
  },
  "elements": [
   {
