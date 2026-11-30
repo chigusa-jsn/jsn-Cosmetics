@@ -1,0 +1,155 @@
+{
+ "textures": {
+  "w": "jsn_cosmetics:item/back/five_dragon_wing",
+  "h": "jsn_cosmetics:item/back/five_dragon_horn",
+  "particle": "jsn_cosmetics:item/back/five_dragon_wing"
+ },
+ "elements": [
+  {
+   "from": [
+    -12,
+    -5,
+    10.8
+   ],
+   "to": [
+    7.6,
+    18,
+    11.100000000000001
+   ],
+   "faces": {
+    "north": {
+     "texture": "#w",
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      0.25,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#w",
+     "uv": [
+      0,
+      0,
+      16,
+      0.25
+     ]
+    },
+    "down": {
+     "texture": "#w",
+     "uv": [
+      0,
+      15.75,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.4,
+    13.0,
+    10.6
+   ],
+   "to": [
+    6.6,
+    18.5,
+    11.8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#h",
+     "uv": [
+      9.4,
+      0,
+      10.6,
+      3.0
+     ]
+    },
+    "south": {
+     "texture": "#h",
+     "uv": [
+      5.4,
+      0,
+      6.6,
+      3.0
+     ]
+    },
+    "east": {
+     "texture": "#h",
+     "uv": [
+      4.2,
+      0,
+      5.4,
+      3.0
+     ]
+    },
+    "west": {
+     "texture": "#h",
+     "uv": [
+      10.6,
+      0,
+      11.8,
+      3.0
+     ]
+    },
+    "up": {
+     "texture": "#h",
+     "uv": [
+      5.4,
+      10.6,
+      6.6,
+      11.8
+     ]
+    },
+    "down": {
+     "texture": "#h",
+     "uv": [
+      5.4,
+      4.2,
+      6.6,
+      5.4
+     ]
+    }
+   },
+   "rotation": {
+    "origin": [
+     6,
+     13,
+     11.2
+    ],
+    "axis": "z",
+    "angle": 22.5
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:phantom_membrane"
+  },
+  "C": {
+   "item": "jsnboss:nightwing_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:night_wings",
+  "count": 1
+ }
+}

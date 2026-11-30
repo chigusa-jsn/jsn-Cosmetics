@@ -770,6 +770,36 @@
    "slot": "cos_back",
    "kind": "back_static",
    "hides": []
+  },
+  {
+   "id": "tidal_cape",
+   "slot": "cos_back",
+   "kind": "back_cape",
+   "hides": []
+  },
+  {
+   "id": "bone_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "labyrinth_arms",
+   "slot": "cos_back",
+   "kind": "back_static",
+   "hides": []
+  },
+  {
+   "id": "night_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
+  },
+  {
+   "id": "five_dragon_wings",
+   "slot": "cos_back",
+   "kind": "back_wings",
+   "hides": []
   }
  ]
 }

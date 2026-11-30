@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:popped_chorus_fruit"
+  },
+  "C": {
+   "item": "jsnboss:five_dragon_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:five_dragon_wings",
+  "count": 1
+ }
+}

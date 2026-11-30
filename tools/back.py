@@ -393,5 +393,125 @@ for j, (y, ang) in enumerate(((10, 22.5), (6.5, 0), (3, -22.5))):
 els += legs + mirror_x(legs)
 add_back("mecha_legs", "機械脚のバックパック", "Mecha Leg Pack", "back_static", {"": els}, T, "minecraft:copper_ingot", "mecha")
 
+
+# ============================================================ 16. 泡沫のマント（泡沢の水馬ケルピー）
+def kelp(im, d):
+    for x0 in (4, 13, 22, 28):
+        for y in range(0, 32):
+            x = x0 + round(math.sin(y * 0.45 + x0) * 1.5)
+            d.point((x, y), fill=rgb("2E7A3A")); d.point((x + 1, y), fill=rgb("4FA84A"))
+    for (cx, cy, r) in ((8, 6, 2), (18, 12, 3), (10, 20, 2), (25, 24, 2), (16, 27, 1)):
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=rgb("E4FBFF"))
+        d.point((cx - r // 2, cy - r // 2), fill=rgb("FFFFFF"))
+
+
+def foam_hem(im, d):
+    for x in range(0, 32, 4):
+        d.ellipse([x - 1, 27, x + 4, 32], fill=rgb("E4FBFF"))
+        d.ellipse([x + 1, 28, x + 3, 30], fill=rgb("9FE8FF"))
+
+
+T = {"c": cape_tex("tidal_cape", rgb("1E5E72"), 41, pattern=kelp, hem=foam_hem),
+     "k": tex32("tidal_foam", lambda im, d: (cloth(im, rgb("BFEFFF"), 8, 42), [d.ellipse([x, y, x + 4, y + 4], outline=rgb("FFFFFF")) for x, y in ((2, 3), (14, 8), (24, 2), (8, 18), (22, 20))])),
+     "b": tex32("tidal_bubble", lambda im, d: (d.rectangle([0, 0, 31, 31], fill=rgb("8FE0FF")), d.rectangle([4, 4, 12, 12], fill=rgb("FFFFFF"))))}
+bubbles = [b(x, y, 10.8, x + sz, y + sz, 10.8 + sz, "b") for x, y, sz in ((4.0, 6.0, 1.4), (10.0, 2.5, 1.0), (6.8, -3.0, 1.2), (11.2, -7.0, 0.8), (3.6, -8.5, 1.0))]
+add_back("tidal_cape", "泡沫のマント", "Seafoam Cape", "back_cape", {"": cape(length=-10, collar_h=1.8) + bubbles}, T, "minecraft:kelp", "tidal")
+
+
+# ============================================================ 17. 双骨の翼（双魂の骨騎士）
+def bone_wing(im, d):
+    root, elbow = (31, 5), (17, 3)
+    tips = ((1, 1), (0, 13), (5, 24), (14, 31))
+    d.line([root, elbow], fill=rgb("8A96A0"), width=5)
+    d.line([root, elbow], fill=rgb("E4ECF2"), width=3)
+    for t in tips:
+        d.line([elbow, t], fill=rgb("8A96A0"), width=4)
+        d.line([elbow, t], fill=rgb("D4E0E8"), width=2)
+        d.ellipse([t[0] - 2, t[1] - 2, t[0] + 2, t[1] + 2], fill=rgb("F0F6FA"), outline=rgb("8A96A0"))
+    d.ellipse([elbow[0] - 3, elbow[1] - 3, elbow[0] + 3, elbow[1] + 3], fill=rgb("F0F6FA"), outline=rgb("8A96A0"))
+    for t in tips[1:]:        # 骨のあいだに青い魂の火
+        m = ((elbow[0] + t[0]) // 2, (elbow[1] + t[1]) // 2)
+        d.point(m, fill=rgb("7FB0FF")); d.point((m[0] + 1, m[1]), fill=rgb("C8E0FF"))
+
+
+T = {"w": tex32("bone_wing", bone_wing)}
+wl = [plate(-9, -3, 7.6, 16, 10.8, 0.3, "w")]
+add_back("bone_wings", "双骨の翼", "Twin Bone Wings", "back_wings", {"_l": wl, "_r": mirror_x(wl)}, T, "minecraft:bone", "twin_bone")
+
+
+# ============================================================ 18. 三面王の武具（三面六臂のミノタウロス）
+def arms(im, d):
+    # 弓（左上→右下にかかる弧）
+    d.arc([1, 1, 31, 31], 190, 350, fill=rgb("5A3A1E"), width=4)
+    d.arc([2, 2, 30, 30], 192, 348, fill=rgb("A8784A"), width=2)
+    d.line([(2, 13), (30, 13)], fill=rgb("F0E8D8"), width=1)
+    # 斧（右上→左下）
+    d.line([(25, 5), (4, 30)], fill=rgb("3A2414"), width=4)
+    d.line([(25, 5), (4, 30)], fill=rgb("8A5A32"), width=2)
+    d.polygon([(19, 1), (31, 0), (31, 14), (24, 12), (21, 7)], fill=rgb("9AA6B8"), outline=rgb("2A2E36"))
+    d.point((26, 7), fill=rgb("C86BFF")); d.point((27, 7), fill=rgb("C86BFF"))
+    d.line([(30, 1), (30, 13)], fill=rgb("F4F8FC"), width=1)
+
+
+T = {"a": tex32("labyrinth_arms", arms),
+     "o": tex32("labyrinth_orb", lambda im, d: (d.rectangle([0, 0, 31, 31], fill=rgb("8A3ACC")), d.rectangle([6, 6, 14, 14], fill=rgb("E0B8FF")))),
+     "s": tex32("labyrinth_strap", lambda im, d: (cloth(im, rgb("5A3A22"), 6, 43), d.rectangle([12, 12, 19, 19], fill=rgb("C8A040"))))}
+els = [plate(-1.0, -3.0, 17.0, 15.0, 10.6, 0.4, "a"),
+       b(3.6, 7.0, 10.0, 12.4, 8.2, 10.7, "s", rot={"origin": [8, 7.6, 10.3], "axis": "z", "angle": 45}),
+       b(7.0, 5.2, 11.0, 9.0, 7.2, 13.0, "o"),
+       b(6.6, 4.8, 11.4, 9.4, 7.6, 12.6, "o", rot={"origin": [8, 6.2, 12], "axis": "z", "angle": 45})]
+add_back("labyrinth_arms", "三面王の武具", "Labyrinth King's Arms", "back_static", {"": els}, T, "minecraft:leather", "labyrinth")
+
+
+# ============================================================ 19. 夜翼（明けない夜の怪鳥）
+def night_wing(im, d):
+    for i, y in enumerate(range(0, 30, 5)):
+        x0 = 2 + i * 2
+        for x in range(x0, 32, 4):
+            tip = (31 - x) // 5
+            d.polygon([(x, y + 2), (x + 4, y), (x + 4, y + 9 + tip), (x + 1, y + 11 + tip)],
+                      fill=rgb("1C2234") if (x // 4 + i) % 2 else rgb("2A3350"), outline=rgb("0C0F18"))
+            d.point((x + 1, y + 10 + tip), fill=rgb("9FF0FF"))
+    rnd = random.Random(44)
+    for _ in range(9):
+        d.point((rnd.randint(8, 30), rnd.randint(2, 26)), fill=rgb("E8F8FF"))
+    # 翼の形に切り抜く（先がとがった羽）
+    mask = Image.new("L", (32, 32), 0)
+    ImageDraw.Draw(mask).polygon([(31, 2), (18, 0), (0, 4), (3, 9), (0, 14), (5, 18), (3, 23), (10, 25), (11, 31), (20, 29), (31, 26)], fill=255)
+    im.paste(Image.new("RGBA", (32, 32), (0, 0, 0, 0)), (0, 0), Image.eval(mask, lambda v: 255 - v))
+    d.line([(31, 2), (0, 4)], fill=rgb("9FF0FF"), width=1)
+
+
+T = {"w": tex32("night_wing", night_wing)}
+wl = [plate(-11, -4, 7.6, 17, 10.8, 0.3, "w")]
+add_back("night_wings", "夜翼", "Nightwing", "back_wings", {"_l": wl, "_r": mirror_x(wl)}, T, "minecraft:phantom_membrane", "nightwing")
+
+
+# ============================================================ 20. 五元竜の翼（五つ首の終焉竜）
+def dragon_wing(im, d):
+    root = (31, 3)
+    tips = ((0, 0), (0, 13), (4, 24), (14, 31), (26, 31))
+    d.polygon([root] + list(tips) + [(31, 24)], fill=rgb("3A1F5A"))
+    for k in range(len(tips) - 1):      # 膜の切れ込み
+        a, c = tips[k], tips[k + 1]
+        m = ((a[0] + c[0]) / 2 + 4, (a[1] + c[1]) / 2 + 1)
+        d.polygon([a, m, c], fill=(0, 0, 0, 0))
+    for y in range(32):
+        for x in range(32):
+            p = im.getpixel((x, y))
+            if p[3] and (x * 3 + y) % 11 == 0:
+                im.putpixel((x, y), rgb("5A2E8A"))
+    for t, col in zip(tips, ("FFFFFF", "FF7040", "8FE8FF", "FFE060", "FFF4D8")):
+        d.line([root, t], fill=rgb(col), width=1)
+    d.ellipse([27, 0, 31, 5], fill=rgb("C45CFF"))
+
+
+T = {"w": tex32("five_dragon_wing", dragon_wing),
+     "h": tex32("five_dragon_horn", lambda im, d: (cloth(im, rgb("2A1A3A"), 6, 45), d.rectangle([0, 0, 31, 6], fill=rgb("C45CFF"))))}
+wl = [plate(-12, -5, 7.6, 18, 10.8, 0.3, "w"),
+      b(5.4, 13.0, 10.6, 6.6, 18.5, 11.8, "h", rot={"origin": [6, 13, 11.2], "axis": "z", "angle": 22.5})]
+add_back("five_dragon_wings", "五元竜の翼", "Five-Element Dragon Wings", "back_wings", {"_l": wl, "_r": mirror_x(wl)}, T,
+         "minecraft:popped_chorus_fruit", "five_dragon")
+
 # 背中の枠の名前
 SLOTS["cos_back"] = ("見た目：背中", "Look: Back", 304)

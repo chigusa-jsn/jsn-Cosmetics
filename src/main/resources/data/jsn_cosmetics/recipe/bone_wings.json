@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jsnboss"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "M M",
+  "MCM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:bone"
+  },
+  "C": {
+   "item": "jsnboss:twin_bone_core"
+  }
+ },
+ "result": {
+  "id": "jsn_cosmetics:bone_wings",
+  "count": 1
+ }
+}
