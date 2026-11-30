@@ -49,6 +49,8 @@ public final class ArmorHider {
                 }
             }
         });
+        int mask = com.chigusa.jsncosmetics.ArmorHide.mask(p.getUUID());
+        for (int i = 0; i < 4; i++) if ((mask & (1 << i)) != 0) hide[i] = true;
         ItemStack[] saved = null;
         for (int i = 0; i < 4; i++) {
             if (!hide[i] || p.getInventory().armor.get(i).isEmpty()) continue;
