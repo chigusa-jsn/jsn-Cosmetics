@@ -513,5 +513,37 @@ wl = [plate(-12, -5, 7.6, 18, 10.8, 0.3, "w"),
 add_back("five_dragon_wings", "五元竜の翼", "Five-Element Dragon Wings", "back_wings", {"_l": wl, "_r": mirror_x(wl)}, T,
          "minecraft:popped_chorus_fruit", "five_dragon")
 
+
+# ============================================================ 21. カエルのリュック（毒沼の大ガエル）
+def frog_skin(im, d):
+    cloth(im, rgb("4F7030"), 10, 46)
+    rnd = random.Random(47)
+    for _ in range(14):
+        x, y = rnd.randint(1, 30), rnd.randint(1, 30)
+        d.rectangle([x, y, x + 1, y], fill=rgb("2C4418"))
+    for _ in range(5):
+        x, y = rnd.randint(2, 29), rnd.randint(2, 29)
+        d.rectangle([x, y, x + 1, y + 1], fill=rgb("C86BFF"))
+
+
+def frog_eye(im, d):
+    d.rectangle([0, 0, 31, 31], fill=rgb("FFC838"))
+    d.rectangle([0, 0, 31, 3], fill=rgb("E8A018"))
+    d.rectangle([4, 13, 27, 18], fill=rgb("100A04"))
+    d.rectangle([5, 6, 9, 9], fill=rgb("FFF4C0"))
+
+
+T = {"s": tex32("frog_pack_skin", frog_skin),
+     "b": tex32("frog_pack_belly", lambda im, d: (cloth(im, rgb("C9C47A"), 8, 48), d.line([(0, 16), (31, 16)], fill=rgb("8A8648"), width=2))),
+     "e": tex32("frog_pack_eye", frog_eye),
+     "t": tex32("frog_pack_strap", lambda im, d: cloth(im, rgb("5A3A22"), 6, 49))}
+els = [b(3.0, 1.5, 10.0, 13.0, 9.5, 14.0, "s"),                 # 体（リュック本体）
+       b(3.5, 1.0, 13.6, 12.5, 6.0, 14.4, "b"),                 # おなかのポケット
+       b(3.5, 9.0, 11.0, 6.5, 11.5, 14.0, "s"), b(9.5, 9.0, 11.0, 12.5, 11.5, 14.0, "s"),   # 目のふくらみ
+       b(3.8, 9.6, 13.6, 6.2, 11.2, 14.2, "e"), b(9.8, 9.6, 13.6, 12.2, 11.2, 14.2, "e"),   # 目
+       b(2.0, 0.5, 11.0, 4.5, 1.5, 13.5, "s"), b(11.5, 0.5, 11.0, 14.0, 1.5, 13.5, "s"),    # 前足
+       b(3.6, 9.4, 9.6, 4.6, 10.6, 10.2, "t"), b(11.4, 9.4, 9.6, 12.4, 10.6, 10.2, "t")]    # 肩ひもの留め具
+add_back("frog_pack", "カエルのリュック", "Frog Backpack", "back_static", {"": els}, T, "minecraft:slime_ball", "venom")
+
 # 背中の枠の名前
 SLOTS["cos_back"] = ("見た目：背中", "Look: Back", 304)

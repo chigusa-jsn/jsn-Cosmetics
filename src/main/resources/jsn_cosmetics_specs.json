@@ -800,6 +800,12 @@
    "slot": "cos_back",
    "kind": "back_wings",
    "hides": []
+  },
+  {
+   "id": "frog_pack",
+   "slot": "cos_back",
+   "kind": "back_static",
+   "hides": []
   }
  ]
 }
