@@ -806,6 +806,12 @@
    "slot": "cos_back",
    "kind": "back_static",
    "hides": []
+  },
+  {
+   "id": "shroom_back",
+   "slot": "cos_back",
+   "kind": "back_static",
+   "hides": []
   }
  ]
 }

@@ -545,5 +545,29 @@ els = [b(3.0, 1.5, 10.0, 13.0, 9.5, 14.0, "s"),                 # 体（リュ�
        b(3.6, 9.4, 9.6, 4.6, 10.6, 10.2, "t"), b(11.4, 9.4, 9.6, 12.4, 10.6, 10.2, "t")]    # 肩ひもの留め具
 add_back("frog_pack", "カエルのリュック", "Frog Backpack", "back_static", {"": els}, T, "minecraft:slime_ball", "venom")
 
+
+# ============================================================ 22. 背中のキノコ（キノコの王様）
+def shroom_cap(im, d):
+    cloth(im, rgb("A8542A"), 10, 50)
+    rnd = random.Random(51)
+    for _ in range(7):
+        x, y = rnd.randint(2, 27), rnd.randint(2, 27)
+        d.ellipse([x, y, x + 3, y + 3], fill=rgb("F4E8C8"))
+        d.point((x + 1, y + 1), fill=rgb("8FF0E0"))
+
+
+T = {"c": tex32("shroom_cap", shroom_cap),
+     "s": tex32("shroom_stem", lambda im, d: cloth(im, rgb("E8DCC0"), 6, 52)),
+     "g": tex32("shroom_gold", lambda im, d: (cloth(im, rgb("D8A820"), 6, 53), d.rectangle([12, 12, 19, 19], fill=rgb("4AD8C8")))),
+     "m": tex32("shroom_moss", lambda im, d: cloth(im, rgb("5A8A3A"), 14, 54))}
+els = [b(3.0, 1.0, 10.0, 13.0, 3.0, 11.0, "m"),                                   # 背中の苔
+       # 大きいキノコ（冠つき）
+       b(7.0, 3.0, 10.4, 9.0, 8.0, 12.4, "s"), b(5.0, 8.0, 9.4, 11.0, 10.0, 13.4, "c"), b(6.0, 10.0, 10.4, 10.0, 11.0, 12.4, "c"),
+       b(7.2, 11.0, 10.6, 8.8, 11.8, 12.2, "g"),
+       # 小さいキノコ2つ
+       b(3.6, 2.0, 10.4, 4.6, 5.0, 11.4, "s"), b(2.6, 5.0, 9.9, 5.6, 6.2, 11.9, "c"),
+       b(11.6, 2.5, 10.4, 12.6, 4.5, 11.4, "s"), b(10.8, 4.5, 9.9, 13.4, 5.5, 11.9, "c")]
+add_back("shroom_back", "背中のキノコ", "Mushroom Patch", "back_static", {"": els}, T, "minecraft:red_mushroom", "spore")
+
 # 背中の枠の名前
 SLOTS["cos_back"] = ("見た目：背中", "Look: Back", 304)
